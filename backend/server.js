@@ -17,7 +17,10 @@ connectDB();
 const app = express();
 
 // ---------------- Global Middleware ----------------
-app.use(cors()); // allows the React frontend (different port) to call this API
+app.use(cors({
+  origin:['http://localhost:3000' ,'https://taskmangmentsystem.netlify.app/'],
+  credentials :true,
+})); // allows the React frontend (different port) to call this API
 app.use(express.json()); // parses incoming JSON bodies into req.body
 
 // ---------------- Routes ----------------
