@@ -4,8 +4,9 @@ A full-stack **Task Management System** built using the **MERN Stack (MongoDB, E
 
 This project was built as part of my placement preparation to demonstrate practical full-stack development skills, including authentication, RESTful API design, and modern frontend architecture.
 
-🔗 **Live Demo:** [https://your-app-name.netlify.app](https://your-app-name.netlify.app)
-🔗 **Backend API:** [https://your-backend.onrender.com](https://your-backend.onrender.com)
+🔗  **Live Demo:** [https://taskmangmentsystem.netlify.app](https://taskmangmentsystem.netlify.app)
+🔗 **Backend API:** [https://task-management-system-xj7j.onrender.com](https://task-management-system-xj7j.onrender.com)
+
 
 > ⚠️ Note: The backend is hosted on Render's free tier, which may take 30–50 seconds to "wake up" on the first request after inactivity.
 
